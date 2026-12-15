@@ -1,6 +1,6 @@
 // Keeps a copy of the map on the phone, so it still opens when the signal drops.
 // The newest version always wins when there is a connection.
-const CACHE = 'naksha-51d5104332', FILES = ["./","./index.html","./manifest.json","./assets/icon-180.png","./assets/icon-192.png","./assets/icon-512.png","./assets/icon-maskable-512.png","./assets/icon.svg","./assets/naksha.css","./assets/naksha.js","./assets/fonts/anek-devanagari-wordmark.woff2","./assets/fonts/anek-latin.woff2"];
+const CACHE = 'naksha-1d815aae36', FILES = ["./","./index.html","./manifest.json","./assets/icon-180.png","./assets/icon-192.png","./assets/icon-512.png","./assets/icon-maskable-512.png","./assets/icon.svg","./assets/naksha.css","./assets/naksha.js","./assets/fonts/anek-devanagari-wordmark.woff2","./assets/fonts/anek-latin.woff2"];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
