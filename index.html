@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Naksha: find your way around Bhavan’s Campus</title>
+<meta name="description" content="A walking map of SPJIMR and Bhavan’s Campus, Andheri West. Tap a place and it takes you there.">
+<meta property="og:title" content="Naksha: find your way around Bhavan’s Campus">
+<meta property="og:description" content="A walking map of SPJIMR and Bhavan’s Campus, Andheri West. Tap a place and it takes you there.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3D1C68">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Naksha">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.json">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/naksha.css">
+</head>
+<body>
+<main id="map" aria-label="Map of Bhavan’s Campus"></main>
+<div id="controls" class="controls"></div>
+<section id="panel" class="panel" aria-label="Places and directions">
+  <button id="grip" class="grip" type="button" aria-label="Show more or less"><span></span></button>
+  <div id="view" tabindex="-1"><p class="loading">Opening the map…</p></div>
+</section>
+<noscript>Naksha needs JavaScript to draw the map.</noscript>
+<script defer src="assets/naksha.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+{
+ "id": "./",
+ "name": "Naksha: Bhavan’s Campus map",
+ "short_name": "Naksha",
+ "description": "Walking map of SPJIMR and Bhavan’s Campus, Andheri West. Tap a place and it takes you there.",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#DBE8C9",
+ "theme_color": "#3D1C68",
+ "categories": [
+  "navigation",
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "assets/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Mess",
+   "url": "./#mess",
+   "icons": [
+    {
+     "src": "assets/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Bistro",
+   "url": "./#bistro",
+   "icons": [
+    {
+     "src": "assets/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Spice and Spoon",
+   "url": "./#spice-and-spoon",
+   "icons": [
+    {
+     "src": "assets/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "SPJIMR Main Building",
+   "url": "./#spjimr",
+   "icons": [
+    {
+     "src": "assets/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "assets/app-home.png",
+   "sizes": "824x1830",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Find any place on campus"
+  },
+  {
+   "src": "assets/app-routes.png",
+   "sizes": "824x1830",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Pick a route and walk"
+  }
+ ]
+}
