@@ -30,6 +30,7 @@ svg { display: block; flex: none; } [hidden] { display: none !important; }
 .search input:focus { outline: 3px solid #C9B2EA; }
 .chips { display: flex; gap: 8px; overflow-x: auto; margin: 12px -18px 0; padding: 0 18px 2px; scrollbar-width: none; } .chips::-webkit-scrollbar { display: none; }
 .chips button { flex: none; display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 5px 14px 4px 6px; border-radius: 99px; border: 1px solid #CFC7DB; background: #fff; font-weight: 600; }
+.chips .plan { flex: none; display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 5px 15px 4px 12px; border-radius: 99px; background: var(--violet); color: #fff; font-weight: 600; text-decoration: none; } .chips .plan svg { font-size: 21px; margin-top: -2px; } .chips .plan:hover { background: var(--violet-deep); }
 .chips button[aria-pressed=true] { background: var(--violet-tint); border-color: var(--violet); }
 .dot { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 18px; flex: none; background: var(--c); }
 .group h3 { margin: 18px 0 2px; } .place { display: flex; gap: 12px; align-items: center; min-height: 48px; text-decoration: none; color: inherit; font-weight: 550; } .place:hover { color: var(--violet); } .place .muted { margin-left: auto; font-weight: 400; font-size: 14px; white-space: nowrap; }
@@ -50,6 +51,14 @@ svg { display: block; flex: none; } [hidden] { display: none !important; }
 @media (max-height: 640px) { .panel:not(.open) .head:has(+ .ways:not([hidden])) p { display: none; } }
 .btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 8px 16px 6px; border-radius: 12px; border: 1px solid var(--violet); background: var(--violet); color: #fff; font-weight: 600; font-size: 17px; text-decoration: none; line-height: 1.2; text-align: center; } .btn svg { font-size: 22px; margin-top: -2px; }
 .btn:hover { background: var(--violet-deep); } .btn.quiet { background: #fff; color: var(--violet); border-color: #BDA9D8; } .btn.quiet:hover { background: var(--violet-tint); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; } .pair .btn, .pair + .btn { padding-inline: 8px; } .acts > div:not(.pair) .btn { width: 100%; }
+@media (max-width: 360px) { .pair .btn { font-size: 15px; gap: 6px; } }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.trip { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 8px; margin-bottom: 4px; } .side { display: grid; align-content: space-between; } .side .round { margin: 0; } #swap { color: var(--violet); }
+.ends { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; min-width: 0; } .end { position: relative; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 2px 12px 0 38px; border-radius: 12px; background: var(--field); color: inherit; text-decoration: none; font-weight: 600; } .end:hover { background: var(--violet-tint); } .end span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .end .empty { color: var(--violet); } .end small { flex: none; width: 36px; font-size: 14px; font-weight: 500; color: var(--muted); }
+.end::before { content: ''; position: absolute; left: 14px; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%; border: 3px solid var(--violet); background: #fff; } .finish::before { border-color: var(--flame); background: var(--flame); } .start::after { content: ''; position: absolute; left: 19px; top: calc(50% + 10px); height: 34px; border-left: 2px dotted #A99DBB; z-index: 1; }
+.trip ~ .away { margin-top: 10px; }
+.picker { display: grid; grid-template-columns: 44px 1fr; gap: 8px; align-items: center; position: sticky; top: -4px; z-index: 1; background: #fff; padding: 4px 0 8px; } .picker .round { margin: 0; } button.place { width: 100%; border: 0; background: none; text-align: left; padding: 0; } .me { --c: #2F6FDE; }
 .two { display: grid; grid-template-columns: auto 1fr; gap: 9px; }
 .more > * { margin-top: 18px; } label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 5px; }
 select { width: 100%; height: 48px; border: 1px solid #A99DBB; border-radius: 10px; background: #fff; padding: 2px 10px 0; text-overflow: ellipsis; }
